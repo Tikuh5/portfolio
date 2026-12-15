@@ -10,9 +10,9 @@
 
 *Celles que tu reconnais, pas celles que tu devrais avoir. La référence suffit, par ex. TELEDE-3, avec trois mots d'intitulé.*
 
-1. 
-2. 
-3. 
+1. CAMPTERRGEOL-1
+2. HISTVIESTRA-1
+3. CAMPGEOLSTRU-3
 4. 
 5. 
 
@@ -24,9 +24,9 @@
 
 | Compétence (réf. + intitulé) | La preuve (quoi, quand, sous quelle forme) | Ce que j'ai décidé (un choix, et pourquoi) | Écrit, audio, images, etc. (où la retrouver, ou perdue) | 
 |---|---|---|---|
-| Compétence 1 |  |  |  |
-| Compétence 2  |  |  |  |
-|  Compétence 3 |  |  |  |
+| CAMPTERRGEOL-1 | Camp de terrain à la Gemmi | Interprétation des unités géologiques et connaissances cartographiques | Rapport du camp |
+| HISTVIESTRA-1  | Note examen | Apprendre les unités stratigraphies | Notes de cours |
+|  CAMPGEOLSTRU-3 |  |  |  |
 |  Compétence 4 (hors cursus) |  |  |  |
 ---
 
